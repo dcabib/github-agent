@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Data & Cache
+data/vector_store/*.faiss
+data/vector_store/*.pkl
+data/cache/*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*.log
+logs/*.gz
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Documentation builds
+docs/_build/
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
